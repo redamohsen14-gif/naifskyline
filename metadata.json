@@ -1,0 +1,6 @@
+{
+  "name": "مركز المقاول الذكي 2026",
+  "description": "منصة ذكية لمراقبة وتوقع أسعار مواد البناء وتكاليف المصنعية في المملكة العربية السعودية مع تحليل مدعوم بالذكاء الاصطناعي وجدول كميات ذكي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
